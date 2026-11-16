@@ -4,4 +4,5 @@
 #
 
 PRODUCT_PACKAGES += \
+    BlissOSSettingsOverlay \
     BlissOSSetupWizardOverlay
