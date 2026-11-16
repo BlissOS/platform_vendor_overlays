@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The BlissOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <color name="bliss_accent">#8E4FC0</color>
+    <color name="bliss_logo_start">#8E4FC0</color>
+    <color name="bliss_logo_end">#B4594A</color>
+    <color name="finish_swipe_arrow">#8E4FC0</color>
+</resources>

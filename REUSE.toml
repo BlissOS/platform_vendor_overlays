@@ -1,0 +1,6 @@
+version = 1
+
+[[annotations]]
+path = ["**.json", "**.jpg"]
+SPDX-FileCopyrightText = "The BlissOS Project"
+SPDX-License-Identifier = "Apache-2.0"
