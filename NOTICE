@@ -1,0 +1,12 @@
+Bliss OS vendor/overlays
+Copyright (C) 2024-2026 Navotpala Tech (Bliss Co-Labs Inc.)
+Licensed under the GNU Affero General Public License v3.0 (LICENSE) or a commercial license
+(LICENSE_COMMERCIAL). See LICENSING.md.
+
+This product may include material from the Android Open Source Project
+(https://source.android.com), licensed under the Apache License, Version 2.0. Those files remain
+under the Apache License, Version 2.0, Copyright (C) The Android Open Source Project; Bliss-authored
+overlay packages and changes are under this tree's dual license.
+
+A copy of the Apache License, Version 2.0 is available at
+https://www.apache.org/licenses/LICENSE-2.0
